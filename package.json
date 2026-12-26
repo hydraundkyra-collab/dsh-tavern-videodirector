@@ -1,0 +1,37 @@
+{
+  "name": "dsh-tavern-videodirector",
+  "displayName": "视频导演台",
+  "version": "1.0.0",
+  "description": "视频导演台：把楼层里的分镜配图按剧情做成首尾帧视频片段（ComfyUI · MiniMax H3），拼接成片后放在楼层底部播放",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.mjs",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check",
+    "pack": "node scripts/pack.mjs",
+    "test": "node --test --test-force-exit test/*.test.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "client.js",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": [
+        "dsh-tavern-plugin"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=20.3.0"
+  }
+}

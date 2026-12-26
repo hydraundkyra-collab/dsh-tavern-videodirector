@@ -1,0 +1,19 @@
+# DSH-Tavern 自动生成的运行时文件
+.tavern-entry.mjs
+.tavern-entry.identity.mjs
+.tavern-status.json
+.tavern-restart.json
+.tavern-source.json
+.tavern-disabled
+.dsh-card.json
+
+# 打包产物与测试临时目录（发布时把 dist 里的 ZIP 上传到 GitHub Release）
+dist/
+.test-tmp/
+
+# Node / 系统临时文件
+node_modules/
+*.tmp-*
+*.part
+.DS_Store
+Thumbs.db
